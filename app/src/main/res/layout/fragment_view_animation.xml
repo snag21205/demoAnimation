@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View Animation Demo"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <ImageView
+            android:id="@+id/ivViewTarget"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/ic_launcher_foreground"
+            android:background="@color/teal_200"
+            android:layout_marginBottom="32dp" />
+
+        <Button
+            android:id="@+id/btnSlideIn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Slide In from Right"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnSlideOut"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Slide Out to Left"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnRotateView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rotate Animation"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnZoomIn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Zoom In"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnBounce"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bounce Animation"
+            android:layout_marginBottom="8dp" />
+
+    </LinearLayout>
+
+</ScrollView>
+
